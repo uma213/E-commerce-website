@@ -1,0 +1,48 @@
+.header{
+    display: flex;
+    justify-content: space-between ;
+    align-items: center;    
+    padding:20px;
+    background-color: rgb(7, 203, 30);
+}
+.Logo{
+     flex-grow: 8;
+    /* font-size: 24px; */
+    /* font-weight: bold; */
+    /* color: rgb(51, 27, 230); */
+    /* text-decoration: none; */
+}
+.navbar ul{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    width:100%;
+    /* gap: 100px; */
+}
+.navbar a{
+    color: rgb(36, 10, 122);
+    text-decoration: none;
+    font-size: 18px;
+}
+.navbar a:hover{
+    text-decoration: underline;
+}
+.Welcome{
+    text-align: center;
+    margin-top: 20px;
+    color: brown;
+}
+.Logo img{
+    width: 120px;
+    height: 120px;
+
+}
+.Searchbar{
+  flex-grow: 1;
+    justify-self: end;
+    gap: 10px;
+}
+.icons{
+    flex-grow:1;
+}
+
